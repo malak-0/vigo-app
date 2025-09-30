@@ -1,0 +1,2 @@
+C:/Users/malakmaloook/vigo_01/android/app/.cxx/RelWithDebInfo/4vk3e4n4/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/malakmaloook/vigo_01/android/app/.cxx/RelWithDebInfo/4vk3e4n4/arm64-v8a/CMakeFiles/rebuild_cache.dir

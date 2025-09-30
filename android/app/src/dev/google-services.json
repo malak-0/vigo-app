@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "793156283067",
+    "project_id": "vigo-b8135",
+    "storage_bucket": "vigo-b8135.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:793156283067:android:d1ede63b3aa2ef6786979e",
+        "android_client_info": {
+          "package_name": "com.example.vigo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDt9GCJOXs4aTyy8-NPgVEGiFJiSpxCovA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:793156283067:android:d849231d15ae86b986979e",
+        "android_client_info": {
+          "package_name": "com.example.vigo.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDt9GCJOXs4aTyy8-NPgVEGiFJiSpxCovA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,2 @@
+C:/Users/malakmaloook/vigo_01/android/app/.cxx/Debug/5e1n6243/x86/CMakeFiles/edit_cache.dir
+C:/Users/malakmaloook/vigo_01/android/app/.cxx/Debug/5e1n6243/x86/CMakeFiles/rebuild_cache.dir
